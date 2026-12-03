@@ -1,5 +1,5 @@
 # Evaluación Kafka · Forma B
 
-Estudiante: rassoto.
+Estudiante: Matias Soto Lopez.
 
 Fuente: Citybikes GBFS v2, Bicing de Barcelona.
