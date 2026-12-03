@@ -55,3 +55,12 @@ cat resultados/indicadores.json
 ```
 
 Registrar en `evidencias/spark.png` los micro-lotes de Structured Streaming y el cálculo batch. Usar el JSON del mismo corte para la actualización manual de Google Sheets y el dashboard. Los conteos con y sin bicicletas deben sumar el total, y el porcentaje se calcula en Spark como `100 × estaciones sin bicicletas / total`.
+
+
+## Dashboard y resultados
+
+[Ver el dashboard público de Bicing en Looker Studio](https://datastudio.google.com/reporting/7174a05e-dbac-41a7-a5e0-66333c185e46/page/tEnnC)
+
+El corte del 3 de diciembre de 2026 a las 18:47:07 UTC (15:47:07 en Chile) contiene **547 estaciones**: 474 con bicicletas y 73 sin bicicletas (13,35 %). El dashboard se actualiza manualmente a partir del mismo corte que [el JSON de Spark](resultados/indicadores.json).
+
+La [evidencia de Kafka](evidencias/kafka.png) muestra 547 mensajes en cada una de dos consultas. La [evidencia de Spark](evidencias/spark.png) reúne las capturas de los dos micro-lotes y del cálculo batch.
